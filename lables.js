@@ -43,20 +43,20 @@
 // "MS,IR-DISABLE-L",
 // ]
 
-const texts = [
-"MA08-L",
-"MA09-L",
-"MA10-L",
-"MA11-L",
-"MD08-L",
-"MD09-L",
-"MD10-L",
-"MD11-L",
-"DATA08-L",
-"DATA09-L",
-"DATA10-L",
-"DATA11-L",
-]
+// const texts = [
+// "MA08-L",
+// "MA09-L",
+// "MA10-L",
+// "MA11-L",
+// "MD08-L",
+// "MD09-L",
+// "MD10-L",
+// "MD11-L",
+// "DATA08-L",
+// "DATA09-L",
+// "DATA10-L",
+// "DATA11-L",
+// ]
 
 // const texts = [
 // "EMA0-L",
@@ -119,7 +119,27 @@ const texts = [
 // ]
 
 
-texts.reverse();
+const texts = [
+"0",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"11",
+"12",
+"13",
+"14",
+"15",
+]
+
+
+// texts.reverse();
 let output = `(kicad_pcb
 \t(version 20260206)
 \t(generator "pcbnew")
@@ -127,7 +147,7 @@ let output = `(kicad_pcb
 `;
 
 texts.forEach((text, index) => {
-    const y = index * 5.08;
+    const y = index * 2.54;
 
     if (text.endsWith("-L")) {
         text = text.replace("-L", "");
@@ -142,7 +162,7 @@ texts.forEach((text, index) => {
 
     output += `
 \t(gr_text "${text}"
-\t\t(at ${y} 0 270)
+\t\t(at 0 ${y} 0)
 \t\t(layer "F.SilkS")
 \t\t(effects
 \t\t\t(font (size 1 1) (thickness 0.1))
@@ -155,3 +175,4 @@ texts.forEach((text, index) => {
 output += `)`;
 
 console.log(output);
+
