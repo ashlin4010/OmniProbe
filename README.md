@@ -6,6 +6,8 @@ The OmniProbe also provides LEDs for each of the 96 signals that make up the Omn
 The OmniProbe provides up to 24 signals to the logic analyzer, 8 of which have fixed assignments, and 16 of which can be assigned to any of the 96 signals on the Omnibus.
 Additionally, there is a connector along the top edge of the board that allows you to connect up the logic analyzer to the top edge of omnibus cards.
 
+![Jumpers](images/jumpers.jpg)
+
 ## Compatibility
 The OmniProbe is designed to be compatible with the PDP-8e Omnibus. It has not been tested or designed to be compatible with any other PDP-8 model. Use at your own risk. If building for the PDP-8/A I recommend using straight Box headers to connectors to ensure that you have clearance for the card to fit into the system.
 
